@@ -99,14 +99,18 @@ confiabilidade da infraestrutura de testes.
 
 ### 📝 Últimos artigos do blog
 
-- [Um travamento no Docker Desktop e uma correção no cliente do Floci](https://ivictors.github.io/victor-dev-blog/pt/posts/travamento-docker-named-pipe-floci/) — o diagnóstico de uma conexão por named pipe que podia bloquear a comunicação com o Docker no Windows.
-- [Migrar de monólito para microsserviços: comece pelas fronteiras](https://ivictors.github.io/victor-dev-blog/pt/posts/migracao-monolito-microsservicos/) — decisões de domínio, dados e operação para uma migração gradual.
-- [Kafka: o que partições, acks e idempotência realmente garantem](https://ivictors.github.io/victor-dev-blog/pt/posts/garantias-entrega-kafka/) — ordem, durabilidade e duplicatas ao longo do processamento de eventos.
-- [Como corrigi uma race condition no Quarkus Roq](https://ivictors.github.io/victor-dev-blog/pt/posts/como-corrigi-uma-race-condition-no-quarkus-roq/) — investigação de um problema intermitente no editor e da correção na sequência de gravação e reconexão.
+- [Secret Manager e menor privilégio em microsserviços](https://ivictors.github.io/victor-dev-blog/pt/posts/secret-manager-microservicos/) — gestão segura de segredos e redução do impacto de credenciais comprometidas.
+- [Transactional Outbox sem promessa de exactly-once](https://ivictors.github.io/victor-dev-blog/pt/posts/transactional-outbox/) — como alinhar mudanças de estado e publicação de eventos sem prometer garantias impossíveis.
+- [Sagas: coreografia, orquestração e compensação](https://ivictors.github.io/victor-dev-blog/pt/posts/sagas-coreografia-orquestracao/) — coordenação de operações distribuídas e tratamento de falhas por compensação.
+- [Observabilidade em microserviços: acompanhe a requisição](https://ivictors.github.io/victor-dev-blog/pt/posts/observabilidade-microservicos/) — logs, métricas e traces para investigar uma requisição entre serviços.
+- [Limites de microserviços e migração com Strangler Fig](https://ivictors.github.io/victor-dev-blog/pt/posts/limites-microservicos-strangler/) — como extrair capacidades de um monólito por etapas controladas.
+- [API Composition para leituras distribuídas](https://ivictors.github.io/victor-dev-blog/pt/posts/composicao-de-api/) — composição de respostas sem transferir regras de negócio para a camada de consulta.
+- [Camada anticorrupção: proteja o domínio na fronteira de integração](https://ivictors.github.io/victor-dev-blog/pt/posts/camada-anticorrupcao/) — isolamento do modelo interno diante de contratos externos.
+- [Diagramas C4 para explicar microsserviços](https://ivictors.github.io/victor-dev-blog/pt/posts/c4-microservicos/) — níveis de representação para comunicar arquitetura com clareza.
+- [Prompt injection em tools de IA: trate a saída do modelo como entrada não confiável](https://ivictors.github.io/victor-dev-blog/pt/posts/prompt-injection-tools/) — limites de segurança para ferramentas acionadas por modelos.
+- [Especificação antes do código gerado por IA](https://ivictors.github.io/victor-dev-blog/pt/posts/especificacao-antes-codigo-ia/) — por que requisitos e critérios de aceitação devem orientar a implementação.
 
 [Leia todos os artigos no blog](https://ivictors.github.io/victor-dev-blog/pt/blog/) · [Versões em inglês](https://ivictors.github.io/victor-dev-blog/en/blog/) · [Converse comigo no LinkedIn](https://www.linkedin.com/in/vi-marques/)
-
----
 
 ### 🤝 Conecte comigo:
 
@@ -121,6 +125,8 @@ confiabilidade da infraestrutura de testes.
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
+
+---
 
 ### 📊 Github Status
 
