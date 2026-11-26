@@ -116,6 +116,12 @@ confiabilidade da infraestrutura de testes.
 
 ---
 
+## Contato & Links
+
+- **LinkedIn:** [linkedin.com/in/vi-marques](https://www.linkedin.com/in/vi-marques/)
+- **Blog:** [ivictors.github.io/victor-dev-blog](https://ivictors.github.io/victor-dev-blog/pt/blog/)
+- **Email:** [victor.oliveira.98v@gmail.com](mailto:victor.oliveira.98v@gmail.com)
+
 ### 🤝 Conecte comigo:
 
 <p align="left">
