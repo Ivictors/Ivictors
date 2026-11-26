@@ -108,27 +108,22 @@ confiabilidade da infraestrutura de testes.
 
 ---
 
-### 📊 Github Status
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ivictors&theme=vision-glow" alt="ivictors" />
-</p>
-
----
-
-## Contato & Links
-
-- **LinkedIn:** [linkedin.com/in/vi-marques](https://www.linkedin.com/in/vi-marques/)
-- **Blog:** [ivictors.github.io/victor-dev-blog](https://ivictors.github.io/victor-dev-blog/pt/blog/)
-- **Email:** [victor.oliveira.98v@gmail.com](mailto:victor.oliveira.98v@gmail.com)
-
 ### 🤝 Conecte comigo:
 
 <p align="left">
   <a href="https://www.linkedin.com/in/vi-marques/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto:Victor.Oliveira.98v@gmail.com">
+  <a href="https://ivictors.github.io/victor-dev-blog/pt/blog/" target="_blank">
+    <img src="https://img.shields.io/badge/Blog-24292f?style=for-the-badge&logo=githubpages&logoColor=white" alt="Blog" />
+  </a>
+  <a href="mailto:victor.oliveira.98v@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
+</p>
+
+### 📊 Github Status
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ivictors&theme=vision-glow" alt="ivictors" />
 </p>
