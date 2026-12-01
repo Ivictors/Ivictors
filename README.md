@@ -21,7 +21,7 @@ Sou um desenvolvedor focado no **ecossistema Java** e na construção de sistema
 
 * **Linguagens & Frameworks:** Java, Spring Boot, Spring Security, Spring Data, Quarkus e Angular.
 * **Qualidade & Testes:** Domínio de JUnit 5 e Mockito (TDD), Lefthook e cobertura (Jacoco).
-* **Dados & Infra:** SQL (PostgreSQL, MySQL, SQL Server, Oracle), NoSQL (MongoDB), Docker, Kubernetes e RabbitMQ/Kafka.
+* **Dados & Infra:** SQL (PostgreSQL, MySQL, SQL Server, Oracle), Docker, RabbitMQ/Kafka.
 * **Arquitetura:** Design de APIs RESTful e fundamentos sólidos de Microsserviços.
 
 ---
